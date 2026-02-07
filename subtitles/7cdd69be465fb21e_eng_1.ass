@@ -1,0 +1,396 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.29,0:00:02.92,Default,,0,0,0,,Welcome back, Father!
+Dialogue: 0,0:00:03.17,0:00:05.26,Default,,0,0,0,,It's good to be home, Ars.
+Dialogue: 0,0:00:06.01,0:00:08.01,Default,,0,0,0,,I'm so glad to see you return safely.
+Dialogue: 0,0:00:09.51,0:00:12.26,Default,,0,0,0,,Our domain, Lamberg,\Nlies in Canarre District.
+Dialogue: 0,0:00:12.26,0:00:15.18,Default,,0,0,0,,We've been dealing with land disputes\Nwith the Province of Seitz.
+Dialogue: 0,0:00:15.31,0:00:18.31,Default,,0,0,0,,Father has been dispatched\Nthere several times.
+Dialogue: 0,0:00:19.02,0:00:22.48,Default,,0,0,0,,Fortunately, spirits here remain high.
+Dialogue: 0,0:00:22.98,0:00:25.23,Default,,0,0,0,,How did the battle go this time?
+Dialogue: 0,0:00:25.36,0:00:27.24,Default,,0,0,0,,It was a great victory.
+Dialogue: 0,0:00:27.24,0:00:30.74,Default,,0,0,0,,Of course, the star was\Nonce again the young lady.
+Dialogue: 0,0:00:31.78,0:00:34.57,Default,,0,0,0,,It's been three years\Nsince Charlotte joined us.
+Dialogue: 0,0:00:35.20,0:00:36.79,Default,,0,0,0,,Good to be back, Ars.
+Dialogue: 0,0:00:37.00,0:00:39.25,Default,,0,0,0,,Welcome home, Charlotte!
+Dialogue: 0,0:00:39.50,0:00:42.50,Default,,0,0,0,,Charlotte appeared like\Na comet on the battlefield
+Dialogue: 0,0:00:42.50,0:00:47.00,Default,,0,0,0,,and soon became the most\Nfeared mage around.
+Dialogue: 0,0:00:48.26,0:00:51.76,Default,,0,0,0,,She was given the title\N"Louvent's Lady of Flames."
+Dialogue: 0,0:00:52.39,0:00:56.89,Default,,0,0,0,,Thanks to her, our mage corps\Nis now the pride of House Louvent
+Dialogue: 0,0:00:56.89,0:01:00.39,Default,,0,0,0,,right alongside my father's infantry corps.
+Dialogue: 0,0:01:00.52,0:01:05.73,Default,,0,0,0,,I never dreamed the addition of one great\Ntalent could change things this much!
+Dialogue: 0,0:01:05.98,0:01:09.48,Default,,0,0,0,,I'm realizing all over again\Njust how important skill is.
+Dialogue: 0,0:01:09.74,0:01:11.99,Default,,0,0,0,,See that, Kreiz, Ren?
+Dialogue: 0,0:01:12.03,0:01:14.03,Default,,0,0,0,,Your father has returned.
+Dialogue: 0,0:01:14.24,0:01:17.24,Default,,0,0,0,,And there's one other bit of good news!
+Dialogue: 0,0:01:17.49,0:01:20.74,Default,,0,0,0,,I now have a little\Nbrother and sister-twins!
+Dialogue: 0,0:01:21.00,0:01:23.50,Default,,0,0,0,,Every time I come home,\Nthey've changed a bit more.
+Dialogue: 0,0:01:23.50,0:01:27.00,Default,,0,0,0,,Yes! But they look so much like Ars!
+Dialogue: 0,0:01:27.50,0:01:32.26,Default,,0,0,0,,I expect them both to be crucial\Nto House Louvent's future.
+Dialogue: 0,0:01:32.51,0:01:34.76,Default,,0,0,0,,Lord Ars, excellent news!
+Dialogue: 0,0:01:34.76,0:01:37.01,Default,,0,0,0,,We may have found some new talent.
+Dialogue: 0,0:01:37.26,0:01:38.76,Default,,0,0,0,,What? Really?!
+Dialogue: 0,0:01:38.77,0:01:43.03,Default,,0,0,0,,Yes! It appears a family of\Nhunters has moved to Lamberg.
+Dialogue: 0,0:01:43.52,0:01:47.23,Default,,0,0,0,,Two of the brothers\Nare quite tall and strong.
+Dialogue: 0,0:01:47.23,0:01:48.98,Default,,0,0,0,,People are singing their praises.
+Dialogue: 0,0:03:20.62,0:03:21.79,Default,,0,0,0,,We're off!
+Dialogue: 0,0:03:22.41,0:03:24.29,Default,,0,0,0,,Good to see you again, Macaroni!
+Dialogue: 0,0:03:24.71,0:03:26.96,Default,,0,0,0,,I'm told the family lives\Nin the woods outside town.
+Dialogue: 0,0:03:27.00,0:03:28.25,Default,,0,0,0,,Ars!
+Dialogue: 0,0:03:28.75,0:03:31.00,Default,,0,0,0,,You heading out somewhere?
+Dialogue: 0,0:03:31.25,0:03:32.50,Default,,0,0,0,,Charlotte!
+Dialogue: 0,0:03:32.50,0:03:35.34,Default,,0,0,0,,Some excellent prospects\Nhave moved into the forest,
+Dialogue: 0,0:03:35.38,0:03:36.72,Default,,0,0,0,,so we're going to meet them!
+Dialogue: 0,0:03:38.51,0:03:41.01,Default,,0,0,0,,I'll come along as your escort.
+Dialogue: 0,0:03:41.01,0:03:42.76,Default,,0,0,0,,I'm off duty today.
+Dialogue: 0,0:03:44.52,0:03:46.77,Default,,0,0,0,,I said we could all go together...
+Dialogue: 0,0:03:47.52,0:03:49.48,Default,,0,0,0,,But I wasn't expecting this.
+Dialogue: 0,0:03:49.48,0:03:51.98,Default,,0,0,0,,Can't we go any faster?
+Dialogue: 0,0:03:51.98,0:03:54.23,Default,,0,0,0,,It's your own fault that you can't ride.
+Dialogue: 0,0:03:54.23,0:03:56.23,Default,,0,0,0,,You're weighing us down.
+Dialogue: 0,0:03:56.74,0:03:58.45,Default,,0,0,0,,That's not true!
+Dialogue: 0,0:03:58.45,0:04:01.24,Default,,0,0,0,,Me and Ars combined don't weigh\Nwhat a single adult would!
+Dialogue: 0,0:04:01.24,0:04:03.49,Default,,0,0,0,,Maybe you should get off and run.
+Dialogue: 0,0:04:03.49,0:04:04.78,Default,,0,0,0,,You get off.
+Dialogue: 0,0:04:04.91,0:04:07.29,Default,,0,0,0,,You're the one who insisted on coming.\NShameless girl!
+Dialogue: 0,0:04:07.33,0:04:09.00,Default,,0,0,0,,I'm escorting Ars!
+Dialogue: 0,0:04:09.00,0:04:11.00,Default,,0,0,0,,I told you I could handle that myself.
+Dialogue: 0,0:04:11.00,0:04:13.25,Default,,0,0,0,,I'm way better suited to protecting him!
+Dialogue: 0,0:04:13.25,0:04:15.25,Default,,0,0,0,,Unlike you, I have real\Nbattle accomplishments.
+Dialogue: 0,0:04:15.51,0:04:19.76,Default,,0,0,0,,I've been fighting on battlefields\Nsince I was younger than you are.
+Dialogue: 0,0:04:19.76,0:04:22.01,Default,,0,0,0,,I'd be more than your match out there.
+Dialogue: 0,0:04:22.01,0:04:23.76,Default,,0,0,0,,I will protect Lord Ars.
+Dialogue: 0,0:04:23.76,0:04:25.51,Default,,0,0,0,,No, I'll protect him.
+Dialogue: 0,0:04:25.52,0:04:29.77,Default,,0,0,0,,Why is looking for new comrades\Nbreaking up the ones I already have?
+Dialogue: 0,0:04:37.99,0:04:40.24,Default,,0,0,0,,That puts me back in the lead!
+Dialogue: 0,0:04:40.49,0:04:43.24,Default,,0,0,0,,Nice work. Now it's my turn!
+Dialogue: 0,0:04:43.49,0:04:45.74,Default,,0,0,0,,They appear to be hunters.
+Dialogue: 0,0:04:46.25,0:04:47.00,Default,,0,0,0,,People?!
+Dialogue: 0,0:04:47.00,0:04:48.75,Default,,0,0,0,,I'm sorry!\NWe didn't see you!
+Dialogue: 0,0:04:49.00,0:04:50.25,Default,,0,0,0,,Are you all right?
+Dialogue: 0,0:04:50.25,0:04:51.00,Default,,0,0,0,,We're fine.
+Dialogue: 0,0:04:53.00,0:04:55.25,Default,,0,0,0,,Hey, could they be...
+Dialogue: 0,0:04:56.00,0:04:58.75,Default,,0,0,0,,I knew it!\NThe brothers we heard about.
+Dialogue: 0,0:04:58.76,0:05:02.10,Default,,0,0,0,,And they have\NProwess stats of 67 and 65?
+Dialogue: 0,0:05:02.14,0:05:03.39,Default,,0,0,0,,Nice numbers!
+Dialogue: 0,0:05:03.51,0:05:06.51,Default,,0,0,0,,As for aptitude, Gatoss has\NA-rank potential for infantry,
+Dialogue: 0,0:05:06.52,0:05:09.02,Default,,0,0,0,,and Marcus is A-ranked for archery.
+Dialogue: 0,0:05:09.77,0:05:12.98,Default,,0,0,0,,Er... what brings you to this forest?
+Dialogue: 0,0:05:13.23,0:05:15.23,Default,,0,0,0,,I have a request to make of you!
+Dialogue: 0,0:05:21.99,0:05:26.74,Default,,0,0,0,,You came all the way out here,\Nand this is all I have to offer...
+Dialogue: 0,0:05:26.74,0:05:27.99,Default,,0,0,0,,I'm so sorry!
+Dialogue: 0,0:05:28.00,0:05:30.50,Default,,0,0,0,,N-No, we're the ones\Nwho dropped in on you...
+Dialogue: 0,0:05:33.75,0:05:36.50,Default,,0,0,0,,That's good stuff!\NWhat kind of meat is this?
+Dialogue: 0,0:05:36.50,0:05:38.50,Default,,0,0,0,,It's the suw we caught earlier.
+Dialogue: 0,0:05:38.76,0:05:42.26,Default,,0,0,0,,They're fast little guys,\Nso they're difficult to hunt,
+Dialogue: 0,0:05:42.26,0:05:44.51,Default,,0,0,0,,but they're absolutely delicious.
+Dialogue: 0,0:05:44.76,0:05:46.26,Default,,0,0,0,,So good!
+Dialogue: 0,0:05:46.26,0:05:48.26,Default,,0,0,0,,Show some decorum.
+Dialogue: 0,0:05:48.27,0:05:50.27,Default,,0,0,0,,Don't you have any shame as an escort?
+Dialogue: 0,0:05:52.02,0:05:57.98,Default,,0,0,0,,So, well... what business does the son\Nof His Lordship have with us?
+Dialogue: 0,0:05:58.73,0:06:03.99,Default,,0,0,0,,We'd like to have Gatoss and Marcus\Nserve as soldiers for House Louvent.
+Dialogue: 0,0:06:04.74,0:06:05.74,Default,,0,0,0,,You mean it?!
+Dialogue: 0,0:06:05.99,0:06:09.74,Default,,0,0,0,,Yes! They clearly both have talent.
+Dialogue: 0,0:06:09.75,0:06:12.50,Default,,0,0,0,,Lord Ars has an impeccable eye for people.
+Dialogue: 0,0:06:12.50,0:06:15.00,Default,,0,0,0,,Isn't that wonderful, my boys?
+Dialogue: 0,0:06:15.00,0:06:18.25,Default,,0,0,0,,You've always said you wanted to\Nmake names for yourselves as soldiers!
+Dialogue: 0,0:06:18.25,0:06:19.25,Default,,0,0,0,,Yes!
+Dialogue: 0,0:06:19.25,0:06:20.75,Default,,0,0,0,,We'll do our best!
+Dialogue: 0,0:06:21.26,0:06:24.51,Default,,0,0,0,,That's the son of His Lordship for you!
+Dialogue: 0,0:06:24.51,0:06:28.51,Default,,0,0,0,,You're so much more mature than my Rosell,
+Dialogue: 0,0:06:28.51,0:06:30.76,Default,,0,0,0,,even though you're not much older.
+Dialogue: 0,0:06:30.77,0:06:34.27,Default,,0,0,0,,Rosell?\NYou have another son?
+Dialogue: 0,0:06:35.02,0:06:35.77,Default,,0,0,0,,Yes!
+Dialogue: 0,0:06:35.98,0:06:38.73,Default,,0,0,0,,Though he's rather inept by comparison...
+Dialogue: 0,0:06:38.73,0:06:41.48,Default,,0,0,0,,Oh, really?\NWhere is he now?
+Dialogue: 0,0:06:41.99,0:06:43.28,Default,,0,0,0,,Now that you mention it...
+Dialogue: 0,0:06:43.49,0:06:44.49,Default,,0,0,0,,That him?
+Dialogue: 0,0:06:45.24,0:06:48.24,Default,,0,0,0,,Rosell! Don't just sneak in\Nwithout saying hello!
+Dialogue: 0,0:06:48.99,0:06:50.74,Default,,0,0,0,,This is the son of the ruling lord!
+Dialogue: 0,0:06:50.74,0:06:52.24,Default,,0,0,0,,Greet him properly!
+Dialogue: 0,0:06:54.25,0:06:55.00,Default,,0,0,0,,U-Um...
+Dialogue: 0,0:06:56.00,0:06:59.25,Default,,0,0,0,,His hair's a different color\Nthan his brothers'.
+Dialogue: 0,0:06:59.25,0:07:00.75,Default,,0,0,0,,Sure is.
+Dialogue: 0,0:07:11.77,0:07:12.77,Default,,0,0,0,,Hey, gross.
+Dialogue: 0,0:07:12.77,0:07:13.52,Default,,0,0,0,,Lord Ars!
+Dialogue: 0,0:07:13.77,0:07:14.77,Default,,0,0,0,,Are you all right?
+Dialogue: 0,0:07:15.27,0:07:17.27,Default,,0,0,0,,The hell is with that Ingenuity stat?!
+Dialogue: 0,0:07:17.27,0:07:19.23,Default,,0,0,0,,He's like Kuroda Kanbei reborn!
+Dialogue: 0,0:07:19.48,0:07:21.23,Default,,0,0,0,,A max of 109?
+Dialogue: 0,0:07:21.23,0:07:22.73,Default,,0,0,0,,He's a monster!
+Dialogue: 0,0:07:22.73,0:07:26.73,Default,,0,0,0,,I doubt I'd find a higher stat in\Nall the Summerforth Empire...
+Dialogue: 0,0:07:27.24,0:07:30.49,Default,,0,0,0,,His current stats are low\Nbecause he's only five years old,
+Dialogue: 0,0:07:30.49,0:07:33.49,Default,,0,0,0,,but with proper training,\Nhe'd be a brilliant retainer for sure!
+Dialogue: 0,0:07:34.25,0:07:36.00,Default,,0,0,0,,I'm terribly sorry.
+Dialogue: 0,0:07:36.00,0:07:39.50,Default,,0,0,0,,Like I said, he's quite inept\Ncompared to his brothers...
+Dialogue: 0,0:07:39.50,0:07:40.75,Default,,0,0,0,,Sir...
+Dialogue: 0,0:07:40.75,0:07:43.25,Default,,0,0,0,,I dearly want him as a retainer, too!
+Dialogue: 0,0:07:46.01,0:07:49.01,Default,,0,0,0,,N-No, you really shouldn't...
+Dialogue: 0,0:07:49.01,0:07:51.51,Default,,0,0,0,,He'd only cause trouble for His Lordship.
+Dialogue: 0,0:07:51.51,0:07:52.76,Default,,0,0,0,,Not at all!
+Dialogue: 0,0:07:52.76,0:07:55.51,Default,,0,0,0,,Rosell, will you join us?!
+Dialogue: 0,0:07:56.27,0:07:58.52,Default,,0,0,0,,Me? A retainer?
+Dialogue: 0,0:07:58.52,0:08:00.98,Default,,0,0,0,,Yes! I believe you have talent!
+Dialogue: 0,0:08:00.98,0:08:03.23,Default,,0,0,0,,So will you come with me, Rosell?
+Dialogue: 0,0:08:03.48,0:08:05.73,Default,,0,0,0,,Me, a retainer?
+Dialogue: 0,0:08:05.99,0:08:08.74,Default,,0,0,0,,You mean... I have to fight?
+Dialogue: 0,0:08:08.99,0:08:11.49,Default,,0,0,0,,He'll have to do what\Nwe say once he's there!
+Dialogue: 0,0:08:11.49,0:08:13.24,Default,,0,0,0,,That's right!
+Dialogue: 0,0:08:13.24,0:08:15.49,Default,,0,0,0,,We'll suck your bones dry!
+Dialogue: 0,0:08:15.75,0:08:18.00,Default,,0,0,0,,Screw that!\NI'll die! No way!
+Dialogue: 0,0:08:19.50,0:08:21.75,Default,,0,0,0,,Rosell! How dare you talk to him like--
+Dialogue: 0,0:08:21.75,0:08:22.75,Default,,0,0,0,,No!
+Dialogue: 0,0:08:22.75,0:08:23.50,Default,,0,0,0,,Hey, you--
+Dialogue: 0,0:08:24.76,0:08:26.76,Default,,0,0,0,,He shut himself up in his room again.
+Dialogue: 0,0:08:27.01,0:08:29.51,Default,,0,0,0,,A-Another rejection...
+Dialogue: 0,0:08:30.01,0:08:33.26,Default,,0,0,0,,I can't help but feel\Nlike I've seen this before.
+Dialogue: 0,0:08:34.52,0:08:38.77,Default,,0,0,0,,I'm so sorry, but I'm afraid\Nhe's unlikely to accept.
+Dialogue: 0,0:08:38.77,0:08:42.23,Default,,0,0,0,,Compared to Gatoss and Marcus,\Nhe's quite frail and timid.
+Dialogue: 0,0:08:42.73,0:08:45.48,Default,,0,0,0,,His mother passed two years ago,
+Dialogue: 0,0:08:45.73,0:08:49.23,Default,,0,0,0,,and he's been so withdrawn ever since.
+Dialogue: 0,0:08:49.49,0:08:54.75,Default,,0,0,0,,By his age, the son of a hunter should be\Nchopping wood and training with a bow,
+Dialogue: 0,0:08:54.99,0:08:59.75,Default,,0,0,0,,but he'd struggle just to survive,\Nmuch less go to war.
+Dialogue: 0,0:08:59.75,0:09:02.25,Default,,0,0,0,,He would only cause\Ntrouble for His Lordship.
+Dialogue: 0,0:09:02.25,0:09:08.76,Default,,0,0,0,,Sir, Rosell's talents aren't for\Nbeing a soldier like his brothers.
+Dialogue: 0,0:09:08.76,0:09:11.76,Default,,0,0,0,,They're talents\Nof the mind-of a strategist.
+Dialogue: 0,0:09:12.01,0:09:13.26,Default,,0,0,0,,A strategist?
+Dialogue: 0,0:09:13.26,0:09:18.01,Default,,0,0,0,,Well, he has always been rather\Nclever and well-spoken...
+Dialogue: 0,0:09:18.02,0:09:22.53,Default,,0,0,0,,I believe his incredible intelligence\Nwill be vital to our cause.
+Dialogue: 0,0:09:22.52,0:09:23.73,Default,,0,0,0,,Really?
+Dialogue: 0,0:09:23.73,0:09:25.98,Default,,0,0,0,,I'm going to ask him again.
+Dialogue: 0,0:09:25.98,0:09:26.73,Default,,0,0,0,,Wait--
+Dialogue: 0,0:09:28.74,0:09:29.49,Default,,0,0,0,,Excuse me!
+Dialogue: 0,0:09:31.99,0:09:33.74,Default,,0,0,0,,S-Sorry!
+Dialogue: 0,0:09:33.74,0:09:35.99,Default,,0,0,0,,I didn't mean to startle you.
+Dialogue: 0,0:09:36.49,0:09:38.99,Default,,0,0,0,,I wanted to apologize for what I said...
+Dialogue: 0,0:09:40.75,0:09:42.25,Default,,0,0,0,,Do you like books?
+Dialogue: 0,0:09:42.75,0:09:44.75,Default,,0,0,0,,Y-Yeah.
+Dialogue: 0,0:09:45.21,0:09:47.50,Default,,0,0,0,,Though this is the only one we have...
+Dialogue: 0,0:09:47.50,0:09:50.50,Default,,0,0,0,,My mom read it to me all the time.
+Dialogue: 0,0:09:51.26,0:09:52.76,Default,,0,0,0,,Really?
+Dialogue: 0,0:09:54.26,0:09:56.76,Default,,0,0,0,,I'm awful at everything...
+Dialogue: 0,0:09:57.26,0:10:02.52,Default,,0,0,0,,But when I'm reading, I can forget\Nall the bad things around me.
+Dialogue: 0,0:10:05.48,0:10:06.48,Default,,0,0,0,,Rosell...
+Dialogue: 0,0:10:07.48,0:10:09.73,Default,,0,0,0,,Would you like to come visit our library?
+Dialogue: 0,0:10:09.99,0:10:12.99,Default,,0,0,0,,Are there... lots of books there?
+Dialogue: 0,0:10:13.24,0:10:13.99,Default,,0,0,0,,Yep!
+Dialogue: 0,0:10:14.49,0:10:16.74,Default,,0,0,0,,And you can take as many as you like.
+Dialogue: 0,0:10:17.24,0:10:18.99,Default,,0,0,0,,I know what you're after!
+Dialogue: 0,0:10:18.99,0:10:22.49,Default,,0,0,0,,Once I take the books, you're\Ngonna force me to do what you say!
+Dialogue: 0,0:10:22.75,0:10:24.25,Default,,0,0,0,,No, of course not!
+Dialogue: 0,0:10:24.25,0:10:28.25,Default,,0,0,0,,I just thought you might enjoy it,\Nsince you love books so much.
+Dialogue: 0,0:10:30.01,0:10:34.26,Default,,0,0,0,,Well, if there's really no catch,\Nthen I guess I'll go.
+Dialogue: 0,0:10:34.26,0:10:35.26,Default,,0,0,0,,Thank you!
+Dialogue: 0,0:10:35.26,0:10:37.93,Default,,0,0,0,,But my brothers have to come, too!
+Dialogue: 0,0:10:37.93,0:10:41.43,Default,,0,0,0,,If anything happens\Nand I'm on my own, I'll die!
+Dialogue: 0,0:10:44.02,0:10:46.48,Default,,0,0,0,,A ferocious beast!\NIt's gonna eat me!
+Dialogue: 0,0:10:46.48,0:10:47.98,Default,,0,0,0,,It's just a dog.
+Dialogue: 0,0:10:47.98,0:10:49.73,Default,,0,0,0,,Welcome, everyone!
+Dialogue: 0,0:10:49.98,0:10:52.98,Default,,0,0,0,,Wow! This is way bigger than our house.
+Dialogue: 0,0:10:53.24,0:10:55.74,Default,,0,0,0,,Armorer? Awesome!
+Dialogue: 0,0:10:55.99,0:10:58.24,Default,,0,0,0,,She'll show you to the barracks,\Nif you'd like.
+Dialogue: 0,0:10:58.24,0:11:00.74,Default,,0,0,0,,This is the head of our mage corps!
+Dialogue: 0,0:11:00.74,0:11:03.24,Default,,0,0,0,,Sheesh, do I have to?
+Dialogue: 0,0:11:03.25,0:11:05.00,Default,,0,0,0,,A girl runs your mage corps?!
+Dialogue: 0,0:11:05.00,0:11:07.00,Default,,0,0,0,,Cool! She's awesome!
+Dialogue: 0,0:11:07.50,0:11:09.25,Default,,0,0,0,,You both show promise.
+Dialogue: 0,0:11:09.25,0:11:11.13,Default,,0,0,0,,Very well, I'll lead you there!
+Dialogue: 0,0:11:11.13,0:11:11.88,Default,,0,0,0,,Great!
+Dialogue: 0,0:11:11.92,0:11:14.97,Default,,0,0,0,,You're leaving me here?!\NCome back!
+Dialogue: 0,0:11:14.97,0:11:17.14,Default,,0,0,0,,Rosell, come join me in the library.
+Dialogue: 0,0:11:20.76,0:11:22.01,Default,,0,0,0,,Incredible, right?
+Dialogue: 0,0:11:22.02,0:11:24.77,Default,,0,0,0,,We have a copy of every book in Missian!
+Dialogue: 0,0:11:31.23,0:11:33.23,Default,,0,0,0,,Go on!\NRead as much as you'd like.
+Dialogue: 0,0:11:34.99,0:11:37.99,Default,,0,0,0,,I've got my daily lessons,\Nso I'll leave you to it for a bit.
+Dialogue: 0,0:11:37.99,0:11:40.49,Default,,0,0,0,,If you have any trouble, just ask Rietz!
+Dialogue: 0,0:11:48.21,0:11:49.71,Default,,0,0,0,,Oh, crud!
+Dialogue: 0,0:11:49.75,0:11:51.92,Default,,0,0,0,,I hope he hasn't left!
+Dialogue: 0,0:11:52.50,0:11:55.50,Default,,0,0,0,,Rietz! Is Rosell still here?
+Dialogue: 0,0:11:56.01,0:11:57.26,Default,,0,0,0,,Lord Ars...
+Dialogue: 0,0:11:57.76,0:12:00.26,Default,,0,0,0,,He was so frantically reading\Nas many books as possible,
+Dialogue: 0,0:12:00.26,0:12:02.76,Default,,0,0,0,,he tired himself out and fell asleep.
+Dialogue: 0,0:12:03.02,0:12:06.27,Default,,0,0,0,,When I taught him words he didn't know,\Nhe grasped them instantly,
+Dialogue: 0,0:12:06.27,0:12:09.98,Default,,0,0,0,,and was able to reason from there\Nto deepen his understanding further.
+Dialogue: 0,0:12:13.48,0:12:15.73,Default,,0,0,0,,His Ingenuity is shooting up!
+Dialogue: 0,0:12:16.99,0:12:18.74,Default,,0,0,0,,In just a few hours?
+Dialogue: 0,0:12:18.74,0:12:20.49,Default,,0,0,0,,He absorbs things so quickly...
+Dialogue: 0,0:12:21.49,0:12:22.99,Default,,0,0,0,,Excuse us!
+Dialogue: 0,0:12:22.99,0:12:25.24,Default,,0,0,0,,Rosell, it's time to go--
+Dialogue: 0,0:12:26.25,0:12:28.50,Default,,0,0,0,,Wow, he's asleep?
+Dialogue: 0,0:12:29.00,0:12:33.25,Default,,0,0,0,,Sheesh, the kid can't even read.\NWhat about this does he enjoy?
+Dialogue: 0,0:12:33.50,0:12:36.25,Default,,0,0,0,,Wait a minute.\NHe can't read?
+Dialogue: 0,0:12:36.51,0:12:39.76,Default,,0,0,0,,Yeah! Our late mother read to him,
+Dialogue: 0,0:12:39.76,0:12:43.01,Default,,0,0,0,,but hunters like us don't need to read,
+Dialogue: 0,0:12:43.01,0:12:44.76,Default,,0,0,0,,so we never learned.
+Dialogue: 0,0:12:46.52,0:12:47.52,Default,,0,0,0,,Huh?
+Dialogue: 0,0:12:48.02,0:12:50.77,Default,,0,0,0,,What are you guys doing here?
+Dialogue: 0,0:12:50.77,0:12:53.73,Default,,0,0,0,,Rosell, how did you learn to read?
+Dialogue: 0,0:12:55.23,0:12:56.23,Default,,0,0,0,,Um...
+Dialogue: 0,0:12:56.74,0:13:02.00,Default,,0,0,0,,I remembered Mom reading\Nto me when I was little,
+Dialogue: 0,0:13:01.99,0:13:04.74,Default,,0,0,0,,and I tried matching\Nwhat she said to the words on the page.
+Dialogue: 0,0:13:04.99,0:13:07.24,Default,,0,0,0,,Eventually, I was able to read it.
+Dialogue: 0,0:13:07.50,0:13:09.25,Default,,0,0,0,,"Eventually"?
+Dialogue: 0,0:13:09.25,0:13:11.25,Default,,0,0,0,,You were only three back then.
+Dialogue: 0,0:13:11.25,0:13:14.75,Default,,0,0,0,,I remember most of what's\Nhappened since I was born.
+Dialogue: 0,0:13:16.00,0:13:18.50,Default,,0,0,0,,He learned how to read on his own?
+Dialogue: 0,0:13:19.01,0:13:22.51,Default,,0,0,0,,I can't let a talent\Nlike this go to waste...
+Dialogue: 0,0:13:24.51,0:13:27.01,Default,,0,0,0,,Rosell's gifts are the real deal.
+Dialogue: 0,0:13:27.27,0:13:31.27,Default,,0,0,0,,How can I explain that to the Kischas?
+Dialogue: 0,0:13:31.77,0:13:38.24,Default,,0,0,0,,If we could show Greg and Rosell that\Nthere are ways to hunt without a bow,
+Dialogue: 0,0:13:38.24,0:13:40.74,Default,,0,0,0,,it may give him confidence.
+Dialogue: 0,0:13:41.49,0:13:42.99,Default,,0,0,0,,Without a bow?
+Dialogue: 0,0:13:44.24,0:13:45.49,Default,,0,0,0,,A trap?
+Dialogue: 0,0:13:45.49,0:13:46.74,Default,,0,0,0,,Yes.
+Dialogue: 0,0:13:46.74,0:13:49.74,Default,,0,0,0,,I know that archery is the primary\Nhunting method in this area,
+Dialogue: 0,0:13:49.75,0:13:53.25,Default,,0,0,0,,but hunting with traps is\Npopular on other continents.
+Dialogue: 0,0:13:53.25,0:13:55.50,Default,,0,0,0,,I-I read about that in a book!
+Dialogue: 0,0:13:55.50,0:13:59.50,Default,,0,0,0,,But suws are fast and smart animals.
+Dialogue: 0,0:13:59.51,0:14:04.52,Default,,0,0,0,,If it's so easy to trap them,\Nwe're better off catching them ourselves.
+Dialogue: 0,0:14:04.51,0:14:06.26,Default,,0,0,0,,Are you sure about that?
+Dialogue: 0,0:14:08.27,0:14:12.02,Default,,0,0,0,,Rosell, strength and stamina\Naren't a person's only weapons.
+Dialogue: 0,0:14:12.02,0:14:14.48,Default,,0,0,0,,Yours is your brain!
+Dialogue: 0,0:14:14.98,0:14:19.74,Default,,0,0,0,,If you use that to create a trap,\NI'm sure your father will acknowledge you.
+Dialogue: 0,0:14:19.74,0:14:22.24,Default,,0,0,0,,Do you want to try with me?
+Dialogue: 0,0:14:22.24,0:14:25.74,Default,,0,0,0,,B-But... there's no way I could...
+Dialogue: 0,0:14:26.99,0:14:28.99,Default,,0,0,0,,Give it a try, Rosell.
+Dialogue: 0,0:14:28.99,0:14:31.74,Default,,0,0,0,,We'll help you in any way we can.
+Dialogue: 0,0:14:31.75,0:14:34.25,Default,,0,0,0,,Give Pops and us the shock of our lives.
+Dialogue: 0,0:14:34.50,0:14:35.75,Default,,0,0,0,,Big Brother...
+Dialogue: 0,0:14:36.75,0:14:38.50,Default,,0,0,0,,I'll try it.
+Dialogue: 0,0:14:38.50,0:14:41.75,Default,,0,0,0,,I want to be useful to you all.
+Dialogue: 0,0:14:45.51,0:14:47.26,Default,,0,0,0,,What is this?
+Dialogue: 0,0:14:48.01,0:14:49.26,Default,,0,0,0,,Pops!
+Dialogue: 0,0:14:49.52,0:14:51.02,Default,,0,0,0,,Look inside!
+Dialogue: 0,0:14:54.77,0:14:55.98,Default,,0,0,0,,Incredible, right?
+Dialogue: 0,0:14:55.98,0:14:58.98,Default,,0,0,0,,It's a trap Rosell made.
+Dialogue: 0,0:14:58.98,0:14:59.98,Default,,0,0,0,,Rosell!
+Dialogue: 0,0:15:00.73,0:15:02.73,Default,,0,0,0,,I've been thinking for a while...
+Dialogue: 0,0:15:02.99,0:15:07.75,Default,,0,0,0,,If my brothers ever got their\Nwish to become soldiers,
+Dialogue: 0,0:15:07.74,0:15:10.99,Default,,0,0,0,,you'd have to do the\Nhunting all on your own.
+Dialogue: 0,0:15:11.50,0:15:12.50,Default,,0,0,0,,So...
+Dialogue: 0,0:15:14.00,0:15:18.76,Default,,0,0,0,,I read that suws have a tendency\Nto charge anything yellow.
+Dialogue: 0,0:15:18.75,0:15:23.26,Default,,0,0,0,,So I used a fence painted\Nyellow to lure them in.
+Dialogue: 0,0:15:23.26,0:15:25.51,Default,,0,0,0,,It's a trap no human would fall for,
+Dialogue: 0,0:15:25.51,0:15:28.51,Default,,0,0,0,,but one anybody could use\Nto easily trap suws.
+Dialogue: 0,0:15:28.76,0:15:30.51,Default,,0,0,0,,And that's not all!
+Dialogue: 0,0:15:30.51,0:15:31.26,Default,,0,0,0,,Look!
+Dialogue: 0,0:15:32.02,0:15:33.52,Default,,0,0,0,,Herbs?
+Dialogue: 0,0:15:33.52,0:15:36.52,Default,,0,0,0,,I-I read that in a book, too.
+Dialogue: 0,0:15:36.52,0:15:41.73,Default,,0,0,0,,Baby suws and nursing mothers\Nhate the smell of herbs.
+Dialogue: 0,0:15:42.23,0:15:47.24,Default,,0,0,0,,So I strung herbs around outside\Nto keep mothers and babies out.
+Dialogue: 0,0:15:47.24,0:15:53.00,Default,,0,0,0,,And I made little exits the babies\Ncan use if they do get stuck inside.
+Dialogue: 0,0:15:53.25,0:15:55.50,Default,,0,0,0,,Suws reproduce quickly,
+Dialogue: 0,0:15:55.50,0:15:58.75,Default,,0,0,0,,but if you target the young,\Nthey'll die out eventually.
+Dialogue: 0,0:15:58.75,0:16:04.76,Default,,0,0,0,,I figured you'd prefer to focus on\Npreserving the balance with nature, so...
+Dialogue: 0,0:16:06.51,0:16:08.76,Default,,0,0,0,,Sorry! I guess I was out of line...
+Dialogue: 0,0:16:12.76,0:16:14.76,Default,,0,0,0,,Isn't Rosell amazing?
+Dialogue: 0,0:16:14.77,0:16:17.27,Default,,0,0,0,,He made such a brilliant trap!
+Dialogue: 0,0:16:17.27,0:16:20.23,Default,,0,0,0,,You have to admit he's got talent.
+Dialogue: 0,0:16:21.48,0:16:23.23,Default,,0,0,0,,Gatoss, Marcus
+Dialogue: 0,0:16:23.73,0:16:26.23,Default,,0,0,0,,You're setting out tomorrow, right?
+Dialogue: 0,0:16:26.49,0:16:28.24,Default,,0,0,0,,Well, yeah.
+Dialogue: 0,0:16:28.74,0:16:30.74,Default,,0,0,0,,Take Rosell with you.
+Dialogue: 0,0:16:31.49,0:16:32.74,Default,,0,0,0,,Dad...
+Dialogue: 0,0:16:32.99,0:16:34.49,Default,,0,0,0,,W-Wait! I-
+Dialogue: 0,0:16:34.75,0:16:37.25,Default,,0,0,0,,Rosell, leave home.
+Dialogue: 0,0:16:38.00,0:16:39.00,Default,,0,0,0,,Lord Ars.
+Dialogue: 0,0:16:39.75,0:16:42.50,Default,,0,0,0,,Please look after Rosell.
+Dialogue: 0,0:16:42.50,0:16:43.25,Default,,0,0,0,,Pops!
+Dialogue: 0,0:16:43.25,0:16:44.42,Default,,0,0,0,,Where's this coming from?
+Dialogue: 0,0:16:44.76,0:16:46.01,Default,,0,0,0,,I'm begging you.
+Dialogue: 0,0:16:54.01,0:16:57.26,Default,,0,0,0,,I knew it.\NMy dad hates me.
+Dialogue: 0,0:16:58.02,0:17:00.02,Default,,0,0,0,,Wait! Where are you going?
+Dialogue: 0,0:17:00.52,0:17:02.98,Default,,0,0,0,,He told me to leave home.
+Dialogue: 0,0:17:02.98,0:17:05.48,Default,,0,0,0,,I can't stay with him anymore.
+Dialogue: 0,0:17:06.74,0:17:09.99,Default,,0,0,0,,I'll stay with you from now on, Lord Ars.
+Dialogue: 0,0:17:09.99,0:17:13.24,Default,,0,0,0,,No! You need to return home for now.
+Dialogue: 0,0:17:13.24,0:17:13.99,Default,,0,0,0,,But...
+Dialogue: 0,0:17:14.49,0:17:17.24,Default,,0,0,0,,I'm sure your father has his reasons.
+Dialogue: 0,0:17:21.00,0:17:25.51,Default,,0,0,0,,Mom started getting sick after I was born.
+Dialogue: 0,0:17:27.01,0:17:32.52,Default,,0,0,0,,Dad hates me because\NI'm the reason she died.
+Dialogue: 0,0:17:34.01,0:17:36.76,Default,,0,0,0,,Mom died because of me.
+Dialogue: 0,0:17:37.52,0:17:39.27,Default,,0,0,0,,That's what they all think.
+Dialogue: 0,0:17:40.02,0:17:43.23,Default,,0,0,0,,That's why I shut myself in my room\Non the anniversary of her death.
+Dialogue: 0,0:17:43.98,0:17:47.23,Default,,0,0,0,,I killed my mom.\NI can't help my family.
+Dialogue: 0,0:17:47.48,0:17:51.48,Default,,0,0,0,,I wish I just hadn't been born.
+Dialogue: 0,0:17:53.74,0:17:55.99,Default,,0,0,0,,Hush! You're gonna wake Rosell.
+Dialogue: 0,0:17:56.24,0:17:57.99,Default,,0,0,0,,Don't worry!\NHe won't wake up.
+Dialogue: 0,0:18:00.75,0:18:04.00,Default,,0,0,0,,Pops, thank you for raising us till now.
+Dialogue: 0,0:18:04.00,0:18:07.25,Default,,0,0,0,,We're going to do you proud as soldiers.
+Dialogue: 0,0:18:07.50,0:18:10.25,Default,,0,0,0,,Say that to the mother\Nwho gave birth to you.
+Dialogue: 0,0:18:11.51,0:18:13.26,Default,,0,0,0,,To Mom!
+Dialogue: 0,0:18:15.01,0:18:19.01,Default,,0,0,0,,Hey, Pops, why'd you\Ntalk that way to Rosell?
+Dialogue: 0,0:18:21.27,0:18:23.52,Default,,0,0,0,,His trap was amazing, wasn't it?
+Dialogue: 0,0:18:23.52,0:18:25.73,Default,,0,0,0,,And he worked so hard to help you...
+Dialogue: 0,0:18:25.73,0:18:26.98,Default,,0,0,0,,I know that.
+Dialogue: 0,0:18:29.23,0:18:32.48,Default,,0,0,0,,The boy should resent me.
+Dialogue: 0,0:18:34.49,0:18:37.49,Default,,0,0,0,,I failed to see his talent.
+Dialogue: 0,0:18:38.24,0:18:42.24,Default,,0,0,0,,In fact, I was only focused\Non what he couldn't do.
+Dialogue: 0,0:18:42.25,0:18:44.25,Default,,0,0,0,,I was so hard on him.
+Dialogue: 0,0:18:45.00,0:18:50.01,Default,,0,0,0,,Not seeing my own child's potential...\NI'm a failure as a father.
+Dialogue: 0,0:18:50.51,0:18:55.77,Default,,0,0,0,,I want him to spend the rest of his life\Nin a place where his talent can shine.
+Dialogue: 0,0:18:56.01,0:19:00.01,Default,,0,0,0,,But he's kind, just like his mother was.
+Dialogue: 0,0:19:00.02,0:19:03.27,Default,,0,0,0,,He's been more worried about me\Nthan about his own talents.
+Dialogue: 0,0:19:04.52,0:19:09.73,Default,,0,0,0,,The only way to get him to leave is\Nto make him hate and resent me.
+Dialogue: 0,0:19:10.73,0:19:14.23,Default,,0,0,0,,It's the only way I can atone\Nfor what I've done to him!
+Dialogue: 0,0:19:14.24,0:19:15.24,Default,,0,0,0,,Pops...
+Dialogue: 0,0:19:15.74,0:19:17.74,Default,,0,0,0,,Gatoss, Marcus...
+Dialogue: 0,0:19:17.74,0:19:22.25,Default,,0,0,0,,Please support Rosell, as I failed to do.
+Dialogue: 0,0:19:24.25,0:19:25.25,Default,,0,0,0,,Because...
+Dialogue: 0,0:19:26.00,0:19:31.76,Default,,0,0,0,,He's my precious son,\Njust like you two are!
+Dialogue: 0,0:19:36.76,0:19:39.01,Default,,0,0,0,,We've come to escort your sons.
+Dialogue: 0,0:19:39.26,0:19:43.51,Default,,0,0,0,,Lord Ars, please look after my boys.
+Dialogue: 0,0:19:43.52,0:19:45.27,Default,,0,0,0,,Thank you for everything.
+Dialogue: 0,0:19:45.27,0:19:46.27,Default,,0,0,0,,Pops!
+Dialogue: 0,0:19:47.02,0:19:48.23,Default,,0,0,0,,We're heading out.
+Dialogue: 0,0:19:48.23,0:19:49.98,Default,,0,0,0,,Good! Give it your best.
+Dialogue: 0,0:19:49.98,0:19:51.48,Default,,0,0,0,,Wait, Big Brothers!
+Dialogue: 0,0:19:53.99,0:19:55.49,Default,,0,0,0,,I'm going, too!
+Dialogue: 0,0:19:55.74,0:19:57.74,Default,,0,0,0,,Rosell?
+Dialogue: 0,0:20:05.75,0:20:08.50,Default,,0,0,0,,If you go, you won't see\Nyour father for a while...
+Dialogue: 0,0:20:08.50,0:20:09.75,Default,,0,0,0,,That's fine.
+Dialogue: 0,0:20:25.77,0:20:29.02,Default,,0,0,0,,I could never hate you, Dad!
+Dialogue: 0,0:20:30.73,0:20:34.23,Default,,0,0,0,,I'm weak, and I'm awful at hunting...
+Dialogue: 0,0:20:34.23,0:20:36.98,Default,,0,0,0,,I couldn't be of any use here at home...
+Dialogue: 0,0:20:37.49,0:20:41.75,Default,,0,0,0,,But I'm gonna go to Lord Ars's place,\Nand study, and learn all kinds of things
+Dialogue: 0,0:20:41.74,0:20:44.24,Default,,0,0,0,,to become useful to the village!
+Dialogue: 0,0:20:44.24,0:20:47.24,Default,,0,0,0,,I'll work to make better traps, too!
+Dialogue: 0,0:20:47.25,0:20:49.25,Default,,0,0,0,,So... So...
+Dialogue: 0,0:20:49.50,0:20:52.75,Default,,0,0,0,,Can we live together when that day comes?!
+Dialogue: 0,0:20:54.51,0:20:55.51,Default,,0,0,0,,Yes!
+Dialogue: 0,0:20:55.76,0:20:58.26,Default,,0,0,0,,I'll be right here waiting!
+Dialogue: 0,0:21:02.01,0:21:03.26,Default,,0,0,0,,I'm on my way!
+Dialogue: 0,0:21:03.31,0:21:04.27,Default,,0,0,0,,Yes! Have a good trip!
+Dialogue: 0,0:21:04.26,0:21:05.51,Default,,0,0,0,,Lord Ars!
+Dialogue: 0,0:21:07.02,0:21:12.73,Default,,0,0,0,,You've enabled Rosell to come\Nserve your house with us.
+Dialogue: 0,0:21:13.23,0:21:14.48,Default,,0,0,0,,Thank you!
+Dialogue: 0,0:21:15.48,0:21:19.48,Default,,0,0,0,,I didn't care if he became my retainer.
+Dialogue: 0,0:21:21.24,0:21:24.49,Default,,0,0,0,,It's true that he has amazing talent.
+Dialogue: 0,0:21:24.99,0:21:27.74,Default,,0,0,0,,I really would love to have him.
+Dialogue: 0,0:21:27.75,0:21:32.26,Default,,0,0,0,,But all that aside, they matter\Nto me as people of our domain.
+Dialogue: 0,0:21:32.75,0:21:37.51,Default,,0,0,0,,Seeing their bond restored\Nmakes me truly happy.
+Dialogue: 0,0:21:38.26,0:21:39.51,Default,,0,0,0,,Lord Ars...
+Dialogue: 0,0:21:39.51,0:21:41.51,Default,,0,0,0,,We'll serve you with all we have!
+Dialogue: 0,0:21:41.51,0:21:45.01,Default,,0,0,0,,We'll become fine\Nsoldiers and keep you safe!
+Dialogue: 0,0:21:45.51,0:21:47.26,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:21:49.27,0:21:50.77,Default,,0,0,0,,I'll try hard, too!
+Dialogue: 0,0:21:51.27,0:21:52.73,Default,,0,0,0,,Glad to have you.
+Dialogue: 0,0:21:52.98,0:21:53.98,Default,,0,0,0,,Thank you!
+Dialogue: 0,0:23:25.74,0:23:29.24,Default,,0,0,0,,With Rosell and his brothers joining us,\Nrecruiting is going well!
+Dialogue: 0,0:23:29.24,0:23:30.49,Default,,0,0,0,,Don't let your guard down.
+Dialogue: 0,0:23:30.49,0:23:33.49,Default,,0,0,0,,Danger could strike Lamberg at any time.
+Dialogue: 0,0:23:33.50,0:23:36.00,Default,,0,0,0,,Oh, Rietz! You're such a worrywart!
+Dialogue: 0,0:23:36.25,0:23:38.50,Default,,0,0,0,,Next time: "The Storm Arrives!"
+Dialogue: 0,0:23:38.50,0:23:40.00,Default,,0,0,0,,Wait, a storm?!
